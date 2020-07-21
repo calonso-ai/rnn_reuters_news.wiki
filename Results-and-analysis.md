@@ -7,9 +7,10 @@ approximately. These results could improve, if samples or epochs number increase
 
 In addition, the model presents overfitting, since early epochs accuracy obtained with the training and test set are similar, however, when we increase the epochs number, the accuracy with both sets diverges. As conclusion, after being trained with the training set, model is not able to generalize properly.
 
-![Simple LSTM accuracy](https://user-images.githubusercontent.com/42323322/88070436-f710b900-cb72-11ea-83fa-c625c98b1c2b.png)
+![Simple LSTM network accuracy](https://user-images.githubusercontent.com/42323322/88069086-4fdf5200-cb71-11ea-9f58-c7fa161d527a.png)
 
-![Simple LSTM network loss function](https://user-images.githubusercontent.com/42323322/88069086-4fdf5200-cb71-11ea-9f58-c7fa161d527a.png)
+![Simple LSTM loss function](https://user-images.githubusercontent.com/42323322/88070436-f710b900-cb72-11ea-83fa-c625c98b1c2b.png)
+
 
 Secondly, a deep LSTM network architecture is designed using eight different input length sequence, so as result eight models are implemented. The basic architecture for eight model is:
 
@@ -25,8 +26,8 @@ Note that the accuracy increases and the loss function decreases as the input le
 
 Since when working with texts, a RNN uses each text word as neuronal network input, and it is iterated until it has just went over the text, according configured length. So, the greater the input length sequence, the more times the neural network will run, therefore the more time and more computational cost we will use. Additionally, when we increase input length sequence, the embedding matrix increases, therefore, for each iteration we will work with a larger matrix, and as consequence, we will have more execution time.
 
-![Deep LSTM network Loss function](https://user-images.githubusercontent.com/42323322/88073962-1873a400-cb77-11ea-91e3-12e0f93043ae.png)
-
 ![Deep LSTM network Accuracy](https://user-images.githubusercontent.com/42323322/88074184-5f619980-cb77-11ea-8552-0621de82d1f1.png)
+
+![Deep LSTM network Loss function](https://user-images.githubusercontent.com/42323322/88073962-1873a400-cb77-11ea-91e3-12e0f93043ae.png)
 
 Finally, in the optimization step, it´s found an accuracy maximum (73%) when GRU cells and input length sequence of 300 words are performed.
